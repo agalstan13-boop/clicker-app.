@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Кликер</title>
+    <style>
+        body { text-align: center; font-family: Arial; }
+        button { padding: 15px; font-size: 20px; }
+        p { font-size: 24px; }
+    </style>
+</head>
+<body>
+    <h1>Кликер</h1>
+    <button onclick="addClick()">Клик!</button>
+    <p id="count">Кликов: 0</p>
+    <script>
+        let clicks = 0;
+        function addClick() {
+            clicks++;
+            document.getElementById('count').innerText = `Кликов: ${clicks}`;
+        }
+    </script>
+</body>
+</html>
